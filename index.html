@@ -1,0 +1,201 @@
+<!doctype html><html lang='en'><head><meta charset='utf-8'><title>Branding &amp; Content Creation Portfolio</title><meta name='viewport' content='width=1123'><style>
+@font-face{font-family:'Poppins';src:url('Poppins-Light.ttf');font-weight:300;font-style:normal;font-display:block;}
+@font-face{font-family:'Poppins';src:url('Poppins-LightItalic.ttf');font-weight:300;font-style:italic;font-display:block;}
+@font-face{font-family:'Poppins';src:url('Poppins-Regular.ttf');font-weight:400;font-style:normal;font-display:block;}
+@font-face{font-family:'Poppins';src:url('Poppins-Medium.ttf');font-weight:500;font-style:normal;font-display:block;}
+@font-face{font-family:'Poppins';src:url('Poppins-MediumItalic.ttf');font-weight:500;font-style:italic;font-display:block;}
+@font-face{font-family:'Poppins';src:url('Poppins-SemiBold.ttf');font-weight:600;font-style:normal;font-display:block;}
+@font-face{font-family:'Poppins';src:url('Poppins-ExtraBold.ttf');font-weight:800;font-style:normal;font-display:block;}
+:root{--ink:#0B0B0F;--paper:#FFFFFF;--bone:#F5F4F1;--bone2:#ECEAE4;--blue:#005EFF;--line:#E4E2DD;--muted:#6E6E76;--muted2:#A6A6AC;}
+*{margin:0;padding:0;box-sizing:border-box;}
+html,body{background:#2c2c2c;font-family:'Poppins',sans-serif;}
+@page{size:297mm 210mm;margin:0;}
+body{color:var(--ink);-webkit-font-smoothing:antialiased;text-rendering:geometricPrecision;}
+.page{position:relative;width:297mm;height:210mm;overflow:hidden;background:var(--paper);page-break-after:always;}
+.page:last-child{page-break-after:auto;}
+.pad{position:absolute;inset:0;padding:15mm 16mm;}
+.disp{font-weight:800;letter-spacing:-.03em;line-height:.98;}
+.it{font-weight:500;font-style:italic;}
+.lbl{font-weight:500;text-transform:uppercase;letter-spacing:.17em;font-size:8.4px;color:var(--muted);}
+.lead{font-weight:300;font-size:12.8px;line-height:1.62;color:#26262C;}
+.body{font-weight:300;font-size:10.8px;line-height:1.6;color:#3a3a40;}
+.eyebrow{display:flex;align-items:center;gap:8px;}
+.eyebrow .tick{display:inline-block;width:16px;height:1.6px;background:var(--blue);}
+.eyebrow .t{font-weight:600;text-transform:uppercase;letter-spacing:.16em;font-size:8.6px;color:var(--ink);}
+.pnum{position:absolute;bottom:11mm;font-weight:500;font-size:8px;letter-spacing:.13em;color:var(--muted2);text-transform:uppercase;}
+.pnum.l{left:16mm;}.pnum.r{right:16mm;text-align:right;}
+
+.cover{background:#000;color:#fff;}
+.cover h1{font-weight:800;font-size:58px;line-height:1.06;letter-spacing:-.025em;color:#fff;}
+.cover h1 .it{font-weight:500;font-style:italic;}
+.cover .sub{font-weight:500;text-transform:uppercase;letter-spacing:.22em;font-size:10px;color:#cfcfd6;margin-top:22px;}
+.cover .foot{position:absolute;left:16mm;right:16mm;bottom:14mm;display:flex;justify-content:space-between;align-items:flex-end;}
+.cover .foot .lbl{color:#8b8b93;line-height:1.5;}
+
+.idx-row{display:grid;grid-template-columns:60px 1fr auto;align-items:baseline;gap:14px;padding:9px 0;border-top:1px solid var(--line);}
+.idx-row:last-child{border-bottom:1px solid var(--line);}
+.idx-num{font-weight:800;font-size:24px;line-height:1;letter-spacing:-.02em;}
+.idx-client{font-weight:600;font-size:14px;letter-spacing:-.01em;}
+.idx-cat{font-weight:300;font-size:10px;color:var(--muted);margin-top:1px;}
+.idx-year{font-weight:500;font-size:8.5px;letter-spacing:.1em;color:var(--muted);}
+.sect-label{font-weight:600;text-transform:uppercase;letter-spacing:.18em;font-size:8.6px;color:var(--blue);margin:14px 0 6px;}
+
+.divider{background:#000;color:#fff;}
+.divider .big{font-weight:800;font-size:86px;line-height:.94;letter-spacing:-.03em;color:#fff;}
+.divider .big .it{font-weight:500;font-style:italic;}
+.divider .ghost{position:absolute;right:14mm;top:10mm;font-weight:800;font-size:150px;color:rgba(255,255,255,.06);letter-spacing:-.03em;}
+.divider .lede{font-weight:300;font-size:13px;line-height:1.6;color:#c9c9d1;max-width:120mm;margin-top:16px;}
+.divider .list{display:flex;gap:26px;margin-top:22px;}
+.divider .list .it2{font-weight:500;font-size:8.4px;letter-spacing:.12em;text-transform:uppercase;color:#8b8b93;}
+
+.open{display:grid;grid-template-columns:43.5% 56.5%;height:100%;}
+.open .L{position:relative;padding:15mm 9mm 14mm 16mm;display:flex;flex-direction:column;}
+.open .R{position:relative;overflow:hidden;background:var(--bone);}
+.open .R .hero{position:absolute;inset:0;background-size:cover;background-position:center;}
+.open .bignum{position:absolute;right:9mm;top:11mm;font-weight:800;font-size:110px;line-height:1;color:var(--bone2);letter-spacing:-.03em;}
+.open .inner{position:relative;z-index:1;display:flex;flex-direction:column;height:100%;}
+.ptitle{font-weight:800;font-size:48px;line-height:.98;letter-spacing:-.03em;margin-top:6px;}
+.psub{font-weight:300;font-size:12.5px;color:var(--muted);margin-top:8px;line-height:1.45;max-width:80mm;}
+.meta{display:grid;grid-template-columns:1fr 1fr;gap:9px 16px;margin-top:auto;}
+.meta .k{font-weight:500;text-transform:uppercase;letter-spacing:.13em;font-size:7.6px;color:var(--muted2);}
+.meta .v{font-weight:500;font-size:10.6px;margin-top:2px;line-height:1.35;}
+
+.detail .head{display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:8mm;}
+.detail .head .t{font-weight:700;font-size:23px;letter-spacing:-.02em;}
+.grid{display:grid;gap:6mm;}
+.tile{position:relative;overflow:hidden;border-radius:2px;background:var(--bone);}
+.tile img{width:100%;height:100%;object-fit:cover;display:block;}
+.panel{background:var(--bone);border-radius:2px;padding:14px 15px;}
+.panel h4{font-weight:600;text-transform:uppercase;letter-spacing:.13em;font-size:8px;color:var(--muted);margin-bottom:9px;}
+.scope ul{list-style:none;}.scope li{font-weight:400;font-size:10.2px;line-height:1.45;padding-left:14px;position:relative;margin-bottom:6px;color:#2c2c32;}
+.scope li::before{content:"";position:absolute;left:0;top:6px;width:6px;height:6px;background:var(--blue);clip-path:polygon(0 0,100% 50%,0 100%);}
+.specimen .big{font-weight:700;font-size:28px;line-height:1;}
+.specimen .row{font-weight:300;font-size:10px;color:var(--muted);margin-top:4px;}
+.pal{display:flex;height:100%;border-radius:2px;overflow:hidden;}
+.pal .sw{flex:1;position:relative;}
+.pal .sw .hx{position:absolute;left:7px;bottom:7px;font-weight:500;font-size:7px;letter-spacing:.02em;}
+
+/* content feed — top aligned, no gray fill */
+.feed{display:grid;align-items:start;}
+.card{overflow:hidden;border-radius:2px;background:transparent;}
+.card img{width:100%;height:auto;display:block;}
+.cap{display:flex;justify-content:space-between;align-items:baseline;margin-top:5px;gap:6px;}
+.cap .n{font-weight:500;font-size:8.6px;color:#2c2a24;}
+.cap .ty{font-weight:500;font-size:6.8px;letter-spacing:.1em;color:var(--muted2);text-transform:uppercase;white-space:nowrap;}
+.vslot{border:1px solid var(--line);border-radius:2px;background:var(--bone);display:flex;flex-direction:column;align-items:center;justify-content:center;aspect-ratio:9/16;}
+.tag{font-weight:500;font-size:7px;letter-spacing:.12em;text-transform:uppercase;border:1px solid var(--line);border-radius:999px;padding:2px 8px;display:inline-block;color:#2c2a24;}
+.meta2{display:flex;gap:6px;flex-wrap:wrap;}
+.badge{font-weight:500;font-size:8px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-top:9px;}
+
+.contact{background:#000;color:#fff;}
+.contact h2{font-weight:800;font-size:56px;line-height:1.0;letter-spacing:-.03em;color:#fff;}
+.contact h2 .it{font-weight:500;font-style:italic;}
+.contact .k{font-weight:500;font-size:8px;letter-spacing:.14em;color:#7d7d86;text-transform:uppercase;margin-bottom:2px;}
+.contact .v{font-weight:400;font-size:13px;color:#d6d6dc;margin-bottom:12px;}
+
+html,body{background:#161616;}
+body{padding:26px 0 60px;}
+.page{margin:0 auto 26px auto;box-shadow:0 18px 50px rgba(0,0,0,.45);}
+.wrap{max-width:1123px;margin:0 auto 20px auto;padding:0 16px;color:#cfcfd6;display:flex;justify-content:space-between;align-items:baseline;gap:12px;}
+.wrap .t{font-weight:700;font-size:15px;color:#fff;letter-spacing:-.01em;}
+.wrap .s{font-weight:400;font-size:11px;color:#8b8b93;}
+.vgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:9mm;max-width:176mm;margin:0 auto;align-items:start;}
+.vcard video{width:100%;height:auto;display:block;border-radius:3px;background:#000;}
+.vcard .cap{display:flex;justify-content:space-between;align-items:baseline;margin-top:5px;gap:6px;}
+.vcard .n{font-weight:500;font-size:8.6px;color:#2c2a24;}
+.vcard .ty{font-weight:500;font-size:6.8px;letter-spacing:.1em;color:var(--muted2);text-transform:uppercase;}
+</style></head><body><div class="wrap"><div class="t">Branding &amp; Content Creation — Portfolio</div><div class="s">Tap any reel to play ▶</div></div>
+<section class="page cover">
+  <div class="pad">
+    <div class="eyebrow"><span class="tick"></span><span class="t" style="color:#cfcfd6">Portfolio — Selected Work 2024–2025</span></div>
+    <div style="position:absolute;left:16mm;top:70mm;">
+      <h1 class="disp">Branding &amp;<br><span class="it">Content</span> Creation</h1>
+      <div class="sub">Brand Identity · Art Direction · Social</div>
+    </div>
+  </div>
+  <div class="foot"><div class="lbl">Design &amp; content creation<br>San José · Costa Rica</div>
+  <div class="lbl" style="text-align:right">Portfolio<br>2024 — 2025</div></div>
+</section>
+<section class="page">
+  <div class="pad" style="display:grid;grid-template-columns:46% 54%;gap:0;">
+    <div style="padding-right:14mm;display:flex;flex-direction:column;">
+      <div class="eyebrow"><span class="tick"></span><span class="t" >Profile — What I do</span></div>
+      <div class="disp" style="font-size:31px;margin-top:16px;">Design with<br><span class="it">intention</span> and craft.</div>
+      <p class="lead" style="margin-top:18px;max-width:90mm;">Designer and content creator. I run social feeds end to end and build clear, memorable brand-identity systems — from the concept to the published piece, from the symbol to the application.</p>
+      <p class="lead" style="margin-top:11px;max-width:90mm;color:#55555c;">Social content design, art direction, reel editing, visual identity and strategy.</p>
+      <div style="margin-top:auto;" class="lbl">Content Creation · Branding</div>
+    </div>
+    <div style="padding-left:14mm;border-left:1px solid var(--line);display:flex;flex-direction:column;justify-content:center;">
+      <div class="sect-label">Section 01 — Content Creation</div>
+      <div class="idx-row"><div class="idx-num">01</div><div><div class="idx-client">Bahía Papagayo</div><div class="idx-cat">Feed &amp; content · Hospitality / real estate</div></div><div class="idx-year">2025</div></div>
+      <div class="idx-row"><div class="idx-num">02</div><div><div class="idx-client">HDT</div><div class="idx-cat">Feed &amp; campaigns · Retail &amp; lifestyle</div></div><div class="idx-year">2025</div></div>
+      <div class="idx-row"><div class="idx-num">03</div><div><div class="idx-client">Cleveland</div><div class="idx-cat">Campaign &amp; reels · Apparel</div></div><div class="idx-year">2025</div></div>
+      <div class="idx-row"><div class="idx-num">04</div><div><div class="idx-client">Fuerza Latina</div><div class="idx-cat">Reels &amp; motion</div></div><div class="idx-year">2025</div></div>
+      <div class="sect-label">Section 02 — Branding</div>
+      <div class="idx-row"><div class="idx-num">05</div><div><div class="idx-client">BCG U</div><div class="idx-cat">Brand identity · Upskilling platform</div></div><div class="idx-year">2024</div></div>
+      <div class="idx-row"><div class="idx-num">06</div><div><div class="idx-client">Invicta Legal</div><div class="idx-cat">Identity &amp; graphic line · Law firm</div></div><div class="idx-year">2025</div></div>
+      <div class="idx-row"><div class="idx-num">07</div><div><div class="idx-client">Agilizar</div><div class="idx-cat">Brand identity · Consulting &amp; training</div></div><div class="idx-year">2025</div></div>
+    </div>
+  </div>
+  <div class="pnum l">Portfolio</div><div class="pnum r">02</div>
+</section>
+<section class="page divider">
+  <div class="ghost">01</div>
+  <div class="pad" style="display:flex;flex-direction:column;justify-content:center;">
+    <div class="eyebrow"><span class="tick"></span><span class="t" style="color:#cfcfd6">Section 01</span></div>
+    <div class="big" style="margin-top:14px">Content<br><span class="it">Creation</span></div>
+    <p class="lede">Social feeds managed end to end and one-off campaigns — design, art direction, copy and reels. Real, published pieces for hospitality, retail and lifestyle brands.</p>
+    <div class="list"><span class="it2">01 · Bahía Papagayo</span><span class="it2">02 · HDT</span><span class="it2">03 · Cleveland</span><span class="it2">04 · Fuerza Latina</span></div>
+  </div>
+  <div class="pnum l" style="color:#6f6f78">Content Creation</div><div class="pnum r" style="color:#6f6f78">03</div>
+</section>
+<section class="page detail">
+  <div class="pad">
+    <div class="head"><div><div class="eyebrow"><span class="tick"></span><span class="t" >Project 01 — Hospitality & real estate</span></div><h2 class="ptitle" style="font-size:38px;margin-top:9px">Bahía Papagayo</h2><div class="badge">Luxury residences &amp; resort · Guanacaste, CR · @bahiapapagayocr</div></div>
+      <p class="body" style="max-width:86mm;text-align:right">End-to-end monthly management of the Instagram feed — architecture, dining, lifestyle and conservation woven into one editorial, natural system, with a bilingual voice for an international audience.</p></div>
+    <div class="feed" style="grid-template-columns:repeat(5,1fr);gap:7mm;"><div><div class="card"><video controls playsinline preload="metadata" poster="01_DgDSt4ylm4g.jpg" style="width:100%;height:auto;display:block;background:#000"><source src="rv_01.mp4" type="video/mp4"></video></div><div class="cap"><span class="n">The Mangroove Residences</span><span class="ty">Reel</span></div></div><div><div class="card"><video controls playsinline preload="metadata" poster="02_DehceooBPgD.jpg" style="width:100%;height:auto;display:block;background:#000"><source src="rv_02.mp4" type="video/mp4"></video></div><div class="cap"><span class="n">Ginger — dining</span><span class="ty">Reel</span></div></div><div><div class="card"><video controls playsinline preload="metadata" poster="03_DeATfSvFBvY.jpg" style="width:100%;height:auto;display:block;background:#000"><source src="rv_03.mp4" type="video/mp4"></video></div><div class="cap"><span class="n">Local flavors</span><span class="ty">Reel</span></div></div><div><div class="card"><img src="04_DeIZzVPjs9q.jpg"></div><div class="cap"><span class="n">World Habitat Day</span><span class="ty">Carousel</span></div></div><div><div class="card"><video controls playsinline preload="metadata" poster="05_DdP01EyFCJG.jpg" style="width:100%;height:auto;display:block;background:#000"><source src="rv_05.mp4" type="video/mp4"></video></div><div class="cap"><span class="n">Residences</span><span class="ty">Reel</span></div></div></div>
+    <div style="position:absolute;left:16mm;right:16mm;bottom:17mm;display:flex;justify-content:space-between;align-items:center;"><div class="meta2"><span class="tag">Feed</span><span class="tag">Reels</span><span class="tag">Carousels</span><span class="tag">Copy</span><span class="tag">Art direction</span></div><div class="lbl">Ongoing · monthly feed</div></div>
+  </div>
+  <div class="pnum l">Bahía Papagayo</div><div class="pnum r">04</div>
+</section>
+<section class="page detail">
+  <div class="pad">
+    <div class="head"><div><div class="eyebrow"><span class="tick"></span><span class="t" >Project 02 — Retail & lifestyle</span></div><h2 class="ptitle" style="font-size:38px;margin-top:9px">HDT</h2><div class="badge">Home, gifts &amp; lifestyle retailer · feed &amp; campaigns</div></div>
+      <p class="body" style="max-width:86mm;text-align:right">Playful, high-energy content for a lifestyle retailer: seasonal campaigns, sale moments and product storytelling — a bold, friendly system that stays consistent across every piece and reel.</p></div>
+    <div class="feed" style="grid-template-columns:repeat(5,1fr);gap:7mm;"><div><div class="card"><img src="06_DgQC0qCuakM.jpg"></div><div class="cap"><span class="n">Black Weekend</span><span class="ty">Post</span></div></div><div><div class="card"><video controls playsinline preload="metadata" poster="07_DfDI9OuOQi9.jpg" style="width:100%;height:auto;display:block;background:#000"><source src="rv_07.mp4" type="video/mp4"></video></div><div class="cap"><span class="n">Wishlist</span><span class="ty">Reel</span></div></div><div><div class="card"><img src="08_De7zjPHk5Vl.jpg"></div><div class="cap"><span class="n">Something special</span><span class="ty">Carousel</span></div></div><div><div class="card"><video controls playsinline preload="metadata" poster="09_DhBhPgbBQw8.jpg" style="width:100%;height:auto;display:block;background:#000"><source src="rv_09.mp4" type="video/mp4"></video></div><div class="cap"><span class="n">Holiday at home</span><span class="ty">Reel</span></div></div><div><div class="card"><img src="10_DhD_E7wFjuT.jpg"></div><div class="cap"><span class="n">Packaging</span><span class="ty">Carousel</span></div></div></div>
+    <div style="position:absolute;left:16mm;right:16mm;bottom:17mm;display:flex;justify-content:space-between;align-items:center;"><div class="meta2"><span class="tag">Campaigns</span><span class="tag">Reels</span><span class="tag">Seasonal</span><span class="tag">Promos</span><span class="tag">Copy</span></div><div class="lbl">Ongoing · monthly feed</div></div>
+  </div>
+  <div class="pnum l">HDT</div><div class="pnum r">05</div>
+</section>
+<section class="page detail">
+  <div class="pad">
+    <div class="head"><div><div class="eyebrow"><span class="tick"></span><span class="t" >Project 03 — Apparel</span></div><h2 class="ptitle" style="font-size:38px;margin-top:9px">Cleveland</h2><div class="badge">Apparel — “37 years dressing Costa Rica”</div></div>
+      <p class="body" style="max-width:88mm;text-align:right">Campaign and reels for an apparel retailer's 37th-anniversary moment — in-store energy, styling content and bold promotional key visuals in the brand's blue system.</p></div>
+    <div class="feed" style="grid-template-columns:repeat(3,1fr);gap:9mm;max-width:176mm;margin:0 auto;"><div><div class="card"><video controls playsinline preload="metadata" poster="p_11.jpg" style="width:100%;height:auto;display:block;background:#000"><source src="rv_11.mp4" type="video/mp4"></video></div><div class="cap"><span class="n">Styling reel</span><span class="ty">Reel</span></div></div><div><div class="card"><video controls playsinline preload="metadata" poster="p_12.jpg" style="width:100%;height:auto;display:block;background:#000"><source src="rv_12.mp4" type="video/mp4"></video></div><div class="cap"><span class="n">New-year finds</span><span class="ty">Reel</span></div></div><div><div class="card"><img src="13_DgtTBr6xN_r.jpg"></div><div class="cap"><span class="n">Anniversary key visual</span><span class="ty">Post</span></div></div></div>
+    <div style="position:absolute;left:16mm;right:16mm;bottom:17mm;display:flex;justify-content:space-between;align-items:center;"><div class="meta2"><span class="tag">Campaign</span><span class="tag">Reels</span><span class="tag">Key visuals</span><span class="tag">In-store</span></div><div class="lbl">Project · one-off pieces</div></div>
+  </div>
+  <div class="pnum l">Cleveland</div><div class="pnum r">06</div>
+</section>
+<section class="page detail">
+  <div class="pad">
+    <div class="head"><div><div class="eyebrow"><span class="tick"></span><span class="t" >Project 04 — Reels & motion</span></div><h2 class="ptitle" style="font-size:38px;margin-top:9px">Fuerza Latina</h2><div class="badge">Short-form video — press play · reels built for the platform</div></div>
+      <p class="body" style="max-width:84mm;text-align:right">Reels and short-form editing for events and classes — rhythm, captions and sound tuned to the platform, with a consistent branded look across every cut.</p></div>
+    <div class="vgrid">
+      <div class="vcard"><video controls playsinline preload="metadata" poster="poster_cropen.jpg"><source src="fl_cropen.mp4" type="video/mp4"></video><div class="cap"><span class="n">CR Open — recap</span><span class="ty">Reel</span></div></div>
+      <div class="vcard"><video controls playsinline preload="metadata" poster="poster_daidai.jpg"><source src="fl_daidai.mp4" type="video/mp4"></video><div class="cap"><span class="n">Dai Dai</span><span class="ty">Reel</span></div></div>
+      <div class="vcard" style="align-self:start"><video controls playsinline preload="metadata" poster="poster_class.jpg"><source src="fl_class.mp4" type="video/mp4"></video><div class="cap"><span class="n">Fitness class</span><span class="ty">Reel</span></div></div>
+    </div>
+    <div style="position:absolute;left:16mm;right:16mm;bottom:17mm;display:flex;justify-content:space-between;align-items:center;"><div class="meta2"><span class="tag">Reels</span><span class="tag">Editing</span><span class="tag">Motion</span><span class="tag">Captions</span></div><div class="lbl">Event &amp; class reels · tap to play</div></div>
+  </div>
+  <div class="pnum l">Fuerza Latina</div><div class="pnum r">07</div>
+</section>
+<section class="page divider">
+  <div class="ghost">02</div>
+  <div class="pad" style="display:flex;flex-direction:column;justify-content:center;">
+    <div class="eyebrow"><span class="tick"></span><span class="t" style="color:#cfcfd6">Section 02</span></div>
+    <div class="big" style="margin-top:14px">Branding</div>
+    <p class="lede">Complete identity systems — from the symbol and logotype to color, typography and applications. Three brands built to be clear, memorable and right.</p>
+    <div class="list"><span class="it2">05 · BCG U</span><span class="it2">06 · Invicta Legal</span><span class="it2">07 · Agilizar</span></div>
+  </div>
+  <div class="pnum l" style="color:#6f6f78">Branding</div><div class="pnum r" style="color:#6f6f78">08</div>
+</section><section class="page" style="padding:0;overflow:hidden"><img src="bcg_open.jpg" style="width:100%;height:100%;object-fit:cover;display:block"></section><section class="page" style="padding:0;overflow:hidden"><img src="bcg_sys.jpg" style="width:100%;height:100%;object-fit:cover;display:block"></section><section class="page" style="padding:0;overflow:hidden"><img src="inv_open.jpg" style="width:100%;height:100%;object-fit:cover;display:block"></section><section class="page" style="padding:0;overflow:hidden"><img src="inv_sys.jpg" style="width:100%;height:100%;object-fit:cover;display:block"></section><section class="page" style="padding:0;overflow:hidden"><img src="inv_edit.jpg" style="width:100%;height:100%;object-fit:cover;display:block"></section><section class="page" style="padding:0;overflow:hidden"><img src="agz_open.jpg" style="width:100%;height:100%;object-fit:cover;display:block"></section><section class="page" style="padding:0;overflow:hidden"><img src="agz_sys.jpg" style="width:100%;height:100%;object-fit:cover;display:block"></section><section class="page contact"><div class="pad" style="display:flex;flex-direction:column;"><div class="eyebrow"><span class="tick"></span><span class="t" style="color:#cfcfd6">Let’s work together</span></div><h2 style="margin-top:16px;">Your next brand or feed,<br>done <span class="it">right.</span></h2><div style="margin-top:auto;display:flex;justify-content:flex-end;align-items:flex-end;"><div class="it" style="font-size:18px;color:#cfc9ba;text-align:right">Content Creation<br>&amp; Branding</div></div></div><div class="pnum l" style="color:#6f6f78">Portfolio</div><div class="pnum r" style="color:#6f6f78">16</div></section></body></html>
