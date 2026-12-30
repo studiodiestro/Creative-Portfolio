@@ -145,7 +145,14 @@ body{padding:26px 0 60px;}
 .case .top{display:flex;justify-content:space-between;align-items:flex-start;}
 .case .cnum{font-weight:800;font-size:60px;line-height:.85;color:var(--bone2);letter-spacing:-.03em;}
 .case .cols{display:grid;grid-template-columns:40% 60%;gap:9mm;height:calc(100% - 46mm);margin-top:8mm;}
-.case .viz{border:1.4px dashed #cfd6e6;border-radius:4px;background:repeating-linear-gradient(45deg,#f8faff,#f8faff 11px,#eef2fb 11px,#eef2fb 22px);display:flex;align-items:center;justify-content:center;color:#9aa3bd;font-weight:500;font-size:11px;text-align:center;}
+.case .viz{border:1px solid var(--line);border-radius:4px;display:flex;align-items:center;justify-content:center;overflow:hidden;background:#fff;}
+.case .viz.vimg{padding:9px;}
+.case .viz.vimg img{width:100%;height:100%;object-fit:contain;}
+.case .viz.vstat{flex-direction:column;align-items:flex-start;justify-content:center;background:#0b0b0f;border:none;padding:14mm;}
+.case .viz.vstat .vk{font-weight:600;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#8b8b93;}
+.case .viz.vstat .vbig{font-weight:800;font-size:92px;line-height:1;color:#fff;letter-spacing:-.03em;margin-top:10px;}
+.case .viz.vstat .vlb{font-weight:500;font-size:15px;color:var(--blue);margin-top:2px;}
+.case .viz.vstat .vsub{font-weight:300;font-size:11px;color:#cfcfd6;margin-top:16px;line-height:1.5;}
 .metrics{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;margin-top:12px;}
 .metric{border:1px solid var(--line);border-radius:3px;padding:10px 11px;}
 .metric .big{font-weight:800;font-size:23px;letter-spacing:-.02em;color:var(--blue);}
@@ -185,17 +192,17 @@ body{padding:26px 0 60px;}
       <div class="col">
         <div class="blk">
           <div class="eyebrow" style="margin-bottom:12px"><span class="tick"></span><span class="t">The team</span></div>
-          <div class="phbox">[ Photo —<br>Roger ]</div>
-          <div class="nm">Roger <span class="ph2" style="font-size:17px">[Last name]</span></div>
+          <img class="ph" src="roger.jpg">
+          <div class="nm">Roger</div>
           <div class="ro">Marketing Specialist</div>
-          <div class="bio dum">[Placeholder — Roger to provide a short bio: his background and what he does, e.g. "Marketing specialist focused on turning campaigns and performance data into clear results and growth."]</div>
+          <div class="bio">A marketing specialist with experience in <b>paid media</b>, <b>email marketing</b> and <b>performance reporting</b> across the U.S. and Mexican markets. I build brand and product communication strategies and turn data-driven insights into decisions that strengthen positioning and drive growth.</div>
         </div>
         <div class="blk">
           <h4>What he does</h4>
-          <div class="chips"><span class="chip dum">[Service]</span><span class="chip dum">[Service]</span><span class="chip dum">[Service]</span></div>
+          <div class="chips"><span class="chip">Paid media</span><span class="chip">Email &amp; CRM</span><span class="chip">Reporting &amp; analytics</span><span class="chip">Brand strategy</span><span class="chip">Audience insights</span></div>
           <h4 style="margin-top:14px">Tools</h4>
-          <div class="chips"><span class="chip dum">[Tool]</span><span class="chip dum">[Tool]</span><span class="chip dum">[Tool]</span><span class="chip dum">[Tool]</span></div>
-          <div class="foot">e.g. Meta Ads · Google Ads · SEO · Analytics — Roger to confirm</div>
+          <div class="chips"><span class="chip">Meta Ads</span><span class="chip">Google Ads</span><span class="chip">Mailchimp</span><span class="chip">Salesforce</span><span class="chip ai">ChatGPT</span><span class="chip">Asana</span></div>
+          <div class="foot">Digital marketing · U.S. &amp; Mexico markets</div>
         </div>
       </div>
     </div>
@@ -243,24 +250,22 @@ body{padding:26px 0 60px;}
   <div class="pad case">
     <div class="top">
       <div><div class="eyebrow"><span class="tick"></span><span class="t">Marketing — Case 01</span></div>
-        <h1 class="disp" style="font-size:34px;margin-top:8px">Case title <span class="ph2">[to come]</span></h1>
-        <div class="psub ph2">[Client / project — placeholder]</div></div>
+        <h1 class="disp" style="font-size:32px;margin-top:8px">Green Valley Atenas School</h1>
+        <div class="psub">Google Ads · Display Network · 30 days</div></div>
       <div class="cnum">01</div>
     </div>
     <div class="cols">
       <div style="display:flex;flex-direction:column">
         <div class="kv">
-          <div class="k">Objective</div><div class="v ph2">[Goal of this analysis — placeholder for the client to replace.]</div>
-          <div class="k">Approach</div><div class="v ph2">[Data &amp; method used — placeholder.]</div>
-          <div class="k">Result</div><div class="v ph2">[Key outcome / insight — placeholder.]</div>
+          <div class="k">Objective</div><div class="v">Increase qualified website traffic and brand awareness among parents interested in private education.</div>
+          <div class="k">Approach</div><div class="v">Responsive Display ads &amp; visual banners with audience segmentation and creative testing — concept “Discover your child's potential.”</div>
+          <div class="k">Result</div><div class="v">485K impressions and 8,734 clicks at a $0.08 CPC, driving an estimated 7,861 website sessions.</div>
         </div>
         <div class="metrics">
-          <div class="metric"><div class="big">+00%</div><div class="lb ph2">[Metric]</div></div>
-          <div class="metric"><div class="big">00K</div><div class="lb ph2">[Metric]</div></div>
-          <div class="metric"><div class="big">0.0x</div><div class="lb ph2">[Metric]</div></div>
+          <div class="metric"><div class="big">485K</div><div class="lb">Impressions</div></div><div class="metric"><div class="big">8,734</div><div class="lb">Clicks</div></div><div class="metric"><div class="big">$0.08</div><div class="lb">Avg. CPC</div></div>
         </div>
       </div>
-      <div class="viz">[ Chart / dashboard visual — to be added ]</div>
+      <div class="viz vimg"><img src="gvas_dash.jpg" alt="Green Valley Atenas School"></div>
     </div>
   </div>
   <div class="pnum l">Creative Portfolio</div><div class="pnum r">07</div>
@@ -268,24 +273,22 @@ body{padding:26px 0 60px;}
   <div class="pad case">
     <div class="top">
       <div><div class="eyebrow"><span class="tick"></span><span class="t">Marketing — Case 02</span></div>
-        <h1 class="disp" style="font-size:34px;margin-top:8px">Case title <span class="ph2">[to come]</span></h1>
-        <div class="psub ph2">[Client / project — placeholder]</div></div>
+        <h1 class="disp" style="font-size:32px;margin-top:8px">Body Line Gym</h1>
+        <div class="psub">Meta Ads · Facebook &amp; Instagram · 30 days</div></div>
       <div class="cnum">02</div>
     </div>
     <div class="cols">
       <div style="display:flex;flex-direction:column">
         <div class="kv">
-          <div class="k">Objective</div><div class="v ph2">[Goal of this analysis — placeholder for the client to replace.]</div>
-          <div class="k">Approach</div><div class="v ph2">[Data &amp; method used — placeholder.]</div>
-          <div class="k">Result</div><div class="v ph2">[Key outcome / insight — placeholder.]</div>
+          <div class="k">Objective</div><div class="v">Increase engagement and generate direct conversations with potential members.</div>
+          <div class="k">Approach</div><div class="v">Engagement campaign on FB &amp; IG (Stories, Reels, Feed) optimized for messaging — concept “Your fitness journey starts here.”</div>
+          <div class="k">Result</div><div class="v">157 conversations started at just $0.48 each on a $75 budget.</div>
         </div>
         <div class="metrics">
-          <div class="metric"><div class="big">+00%</div><div class="lb ph2">[Metric]</div></div>
-          <div class="metric"><div class="big">00K</div><div class="lb ph2">[Metric]</div></div>
-          <div class="metric"><div class="big">0.0x</div><div class="lb ph2">[Metric]</div></div>
+          <div class="metric"><div class="big">157</div><div class="lb">Conversations</div></div><div class="metric"><div class="big">$0.48</div><div class="lb">Cost / conv.</div></div><div class="metric"><div class="big">$75</div><div class="lb">Ad spend</div></div>
         </div>
       </div>
-      <div class="viz">[ Chart / dashboard visual — to be added ]</div>
+      <div class="viz vstat"><div class="vk">Meta Ads · FB &amp; Instagram</div><div class="vbig">157</div><div class="vlb">conversations started</div><div class="vsub">$0.48 cost per conversation · $75 ad spend · 30 days</div></div>
     </div>
   </div>
   <div class="pnum l">Creative Portfolio</div><div class="pnum r">08</div>
@@ -293,24 +296,22 @@ body{padding:26px 0 60px;}
   <div class="pad case">
     <div class="top">
       <div><div class="eyebrow"><span class="tick"></span><span class="t">Marketing — Case 03</span></div>
-        <h1 class="disp" style="font-size:34px;margin-top:8px">Case title <span class="ph2">[to come]</span></h1>
-        <div class="psub ph2">[Client / project — placeholder]</div></div>
+        <h1 class="disp" style="font-size:32px;margin-top:8px">Fuerza Latina — Bolero Criollo</h1>
+        <div class="psub">Meta Ads · Facebook &amp; Instagram · 21 days</div></div>
       <div class="cnum">03</div>
     </div>
     <div class="cols">
       <div style="display:flex;flex-direction:column">
         <div class="kv">
-          <div class="k">Objective</div><div class="v ph2">[Goal of this analysis — placeholder for the client to replace.]</div>
-          <div class="k">Approach</div><div class="v ph2">[Data &amp; method used — placeholder.]</div>
-          <div class="k">Result</div><div class="v ph2">[Key outcome / insight — placeholder.]</div>
+          <div class="k">Objective</div><div class="v">Build awareness of the new Bolero Criollo course and generate enrollment inquiries.</div>
+          <div class="k">Approach</div><div class="v">Engagement + lead-gen on FB &amp; IG (Stories, Feed) with direct messaging — concept “Discover the art of Bolero Criollo.”</div>
+          <div class="k">Result</div><div class="v">143 conversations started at $0.56 each on an $80 budget.</div>
         </div>
         <div class="metrics">
-          <div class="metric"><div class="big">+00%</div><div class="lb ph2">[Metric]</div></div>
-          <div class="metric"><div class="big">00K</div><div class="lb ph2">[Metric]</div></div>
-          <div class="metric"><div class="big">0.0x</div><div class="lb ph2">[Metric]</div></div>
+          <div class="metric"><div class="big">143</div><div class="lb">Conversations</div></div><div class="metric"><div class="big">$0.56</div><div class="lb">Cost / conv.</div></div><div class="metric"><div class="big">$80</div><div class="lb">Ad spend</div></div>
         </div>
       </div>
-      <div class="viz">[ Chart / dashboard visual — to be added ]</div>
+      <div class="viz vimg"><img src="fuerza_ads.jpg" alt="Fuerza Latina — Bolero Criollo"></div>
     </div>
   </div>
   <div class="pnum l">Creative Portfolio</div><div class="pnum r">09</div>
