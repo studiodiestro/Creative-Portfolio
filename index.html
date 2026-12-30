@@ -106,19 +106,21 @@ body{padding:26px 0 60px;}
 .vcard .ty{font-weight:500;font-size:6.8px;letter-spacing:.1em;color:var(--muted2);text-transform:uppercase;}
 
 .who2{display:grid;grid-template-columns:1fr 1fr;height:100%;}
-.who2 .col{padding:14mm 13mm;display:flex;flex-direction:column;}
+.who2 .col{padding:14mm 13mm;display:flex;flex-direction:column;justify-content:space-between;}
 .who2 .col+.col{border-left:1px solid var(--line);}
-.who2 .ph{width:44mm;height:54mm;object-fit:cover;object-position:center 20%;border-radius:3px;background:var(--bone);display:block;}
+.who2 .ph{width:40mm;height:48mm;object-fit:cover;object-position:center 20%;border-radius:3px;background:var(--bone);display:block;filter:grayscale(100%) contrast(1.03);}
 .who2 .phbox{width:44mm;height:54mm;border:1.4px dashed #cfd6e6;border-radius:3px;background:repeating-linear-gradient(45deg,#f8faff,#f8faff 9px,#eef2fb 9px,#eef2fb 18px);display:flex;align-items:center;justify-content:center;color:#9aa3bd;font-weight:500;font-size:10px;font-style:italic;text-align:center;}
-.who2 .nm{font-weight:800;font-size:27px;letter-spacing:-.02em;margin-top:13px;line-height:1;}
-.who2 .ro{font-weight:600;font-size:10px;letter-spacing:.15em;text-transform:uppercase;color:var(--blue);margin-top:6px;}
-.who2 .bio{font-weight:300;font-size:10.6px;line-height:1.55;color:#3a3a40;margin-top:10px;}
+.who2 .nm{font-weight:800;font-size:31px;letter-spacing:-.02em;margin-top:14px;line-height:1;}
+.who2 .ro{font-weight:600;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--blue);margin-top:7px;}
+.who2 .bio{font-weight:300;font-size:12.2px;line-height:1.62;color:#2e2e34;margin-top:13px;max-width:108mm;}
 .who2 .bio.dum{color:var(--muted2);font-style:italic;}
-.who2 h4{font-weight:600;text-transform:uppercase;letter-spacing:.13em;font-size:7.4px;color:var(--muted);margin:12px 0 6px;}
-.chips{display:flex;flex-wrap:wrap;gap:6px;}
-.chip{font-weight:500;font-size:8.6px;letter-spacing:.03em;border:1px solid var(--line);border-radius:999px;padding:4px 10px;color:#2c2a24;}
-.chip.ai{border-color:#bcd0ff;color:var(--blue);background:#f3f7ff;}
-.chip.dum{color:var(--muted2);font-style:italic;}
+.who2 h4{font-weight:700;text-transform:uppercase;letter-spacing:.14em;font-size:8px;color:var(--ink);margin:0 0 8px;}
+.who2 .foot{font-weight:500;font-size:9px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted2);margin-top:14px;}
+.chips{display:flex;flex-wrap:wrap;gap:7px;}
+.chip{font-weight:500;font-size:11px;letter-spacing:.01em;border:1.4px solid var(--ink);border-radius:999px;padding:7px 15px;color:var(--ink);}
+.chip.ai{border:none;color:#fff;background:var(--blue);font-weight:600;}
+.chip.dum{color:var(--muted2);border-color:var(--line);font-style:italic;}
+.who2 .blk+.blk{margin-top:13px;}
 .statement{background:#000;color:#fff;}
 .statement .big{font-weight:800;font-size:66px;line-height:1.02;letter-spacing:-.03em;max-width:230mm;}
 .statement .big .it{font-weight:500;font-style:italic;}
@@ -126,8 +128,10 @@ body{padding:26px 0 60px;}
 .reelpage{padding:0;overflow:hidden;background:#000;}
 .reelpage video{width:100%;height:100%;object-fit:cover;display:block;}
 .artgrid{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:1fr;gap:5mm;height:calc(100% - 42mm);}
-.artgrid .cell{overflow:hidden;border-radius:2px;background:var(--bone);}
+.artgrid .cell{overflow:hidden;border-radius:2px;background:#000;position:relative;}
 .artgrid .cell img{width:100%;height:100%;object-fit:cover;display:block;}
+.artgrid .cell video{width:100%;height:100%;object-fit:cover;display:block;background:#000;}
+.artgrid .playi{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:38px;height:38px;border-radius:999px;background:rgba(0,0,0,.42);color:#fff;font-size:13px;display:flex;align-items:center;justify-content:center;padding-left:3px;pointer-events:none;border:1.5px solid rgba(255,255,255,.85);}
 .artgrid .wide{grid-column:span 2;}
 .case .top{display:flex;justify-content:space-between;align-items:flex-start;}
 .case .cnum{font-weight:800;font-size:60px;line-height:.85;color:var(--bone2);letter-spacing:-.03em;}
@@ -154,25 +158,36 @@ body{padding:26px 0 60px;}
   <div class="pad" style="padding:0">
     <div class="who2">
       <div class="col">
-        <div class="eyebrow" style="margin-bottom:11px"><span class="tick"></span><span class="t">The team</span></div>
-        <img class="ph" src="alexa_upper.jpg">
-        <div class="nm">Alexa Sandoval</div>
-        <div class="ro">Designer</div>
-        <div class="bio">Designer specializing in branding and social media content creation. A creative, visually-driven person who stays on top of emerging technologies to bring ideas to life — from brand identity to motion and social content.</div>
-        <h4>Design</h4>
-        <div class="chips"><span class="chip">Illustrator</span><span class="chip">Photoshop</span><span class="chip">After Effects</span><span class="chip">InDesign</span></div>
-        <h4>AI &amp; emerging tools</h4>
-        <div class="chips"><span class="chip ai">Higgsfield</span><span class="chip ai">Gemini</span><span class="chip ai">Claude</span></div>
+        <div class="blk">
+          <div class="eyebrow" style="margin-bottom:12px"><span class="tick"></span><span class="t">The team</span></div>
+          <img class="ph" src="alexa_upper.jpg">
+          <div class="nm">Alexa Sandoval</div>
+          <div class="ro">Designer · Content Creator</div>
+          <div class="bio">A creative, visually-driven designer specializing in <b>branding</b> and <b>social media content creation</b>. I bring ideas to life — from brand identity to motion and social — and I stay on top of emerging tools to push every project further.</div>
+        </div>
+        <div class="blk">
+          <h4>What I do</h4>
+          <div class="chips"><span class="chip">Brand identity</span><span class="chip">Art direction</span><span class="chip">Social content</span><span class="chip">Motion</span></div>
+          <h4 style="margin-top:14px">Tools</h4>
+          <div class="chips"><span class="chip">Illustrator</span><span class="chip">Photoshop</span><span class="chip">After Effects</span><span class="chip">InDesign</span><span class="chip ai">Higgsfield</span><span class="chip ai">Gemini</span><span class="chip ai">Claude</span></div>
+          <div class="foot">San José, Costa Rica · Available for projects</div>
+        </div>
       </div>
       <div class="col">
-        <div class="eyebrow" style="margin-bottom:11px"><span class="tick"></span><span class="t">The team</span></div>
-        <div class="phbox">[ Photo —<br>Roger ]</div>
-        <div class="nm">Roger <span class="ph2" style="font-size:15px">[Last name]</span></div>
-        <div class="ro">Marketing Specialist</div>
-        <div class="bio dum">[Placeholder — Roger to provide a short bio: his background and what he does, e.g. "Marketing specialist focused on turning campaigns and performance data into clear results and growth."]</div>
-        <h4>Marketing</h4>
-        <div class="chips"><span class="chip dum">[Tool]</span><span class="chip dum">[Tool]</span><span class="chip dum">[Tool]</span><span class="chip dum">[Tool]</span></div>
-        <div class="ph2" style="font-size:8.5px;margin-top:8px">e.g. Meta Ads · Google Ads · SEO · Analytics — Roger to confirm</div>
+        <div class="blk">
+          <div class="eyebrow" style="margin-bottom:12px"><span class="tick"></span><span class="t">The team</span></div>
+          <div class="phbox">[ Photo —<br>Roger ]</div>
+          <div class="nm">Roger <span class="ph2" style="font-size:17px">[Last name]</span></div>
+          <div class="ro">Marketing Specialist</div>
+          <div class="bio dum">[Placeholder — Roger to provide a short bio: his background and what he does, e.g. "Marketing specialist focused on turning campaigns and performance data into clear results and growth."]</div>
+        </div>
+        <div class="blk">
+          <h4>What he does</h4>
+          <div class="chips"><span class="chip dum">[Service]</span><span class="chip dum">[Service]</span><span class="chip dum">[Service]</span></div>
+          <h4 style="margin-top:14px">Tools</h4>
+          <div class="chips"><span class="chip dum">[Tool]</span><span class="chip dum">[Tool]</span><span class="chip dum">[Tool]</span><span class="chip dum">[Tool]</span></div>
+          <div class="foot">e.g. Meta Ads · Google Ads · SEO · Analytics — Roger to confirm</div>
+        </div>
       </div>
     </div>
   </div>
@@ -193,15 +208,15 @@ body{padding:26px 0 60px;}
       <h1 class="disp" style="font-size:34px;margin-top:8px">Art direction &amp; content</h1></div>
       <div class="badge" style="margin:0">Pedigree · QPets · Bahía Papagayo · Cleveland · HDT</div>
     </div>
-    <div class="artgrid"><div class="cell"><img src="art_pedigree.jpg"></div><div class="cell"><img src="art_mqp.jpg"></div><div class="cell"><img src="art_mangroove.jpg"></div><div class="cell"><img src="art_ginger.jpg"></div><div class="cell"><img src="art_cleveland.jpg"></div><div class="cell"><img src="art_flavors.jpg"></div><div class="cell"><img src="art_hdt.jpg"></div><div class="cell"><img src="art_agz.jpg"></div></div>
+    <div class="artgrid"><div class="cell"><video controls playsinline preload="metadata" poster="art_pedigree.jpg"><source src="pedigree.mp4" type="video/mp4"></video><span class="playi">▶</span></div><div class="cell"><video controls playsinline preload="metadata" poster="art_mqp.jpg"><source src="repagro.mp4" type="video/mp4"></video><span class="playi">▶</span></div><div class="cell"><video controls playsinline preload="metadata" poster="art_mangroove.jpg"><source src="rv_01.mp4" type="video/mp4"></video><span class="playi">▶</span></div><div class="cell"><video controls playsinline preload="metadata" poster="art_ginger.jpg"><source src="rv_02.mp4" type="video/mp4"></video><span class="playi">▶</span></div><div class="cell"><video controls playsinline preload="metadata" poster="art_cleveland.jpg"><source src="rv_11.mp4" type="video/mp4"></video><span class="playi">▶</span></div><div class="cell"><video controls playsinline preload="metadata" poster="art_flavors.jpg"><source src="rv_03.mp4" type="video/mp4"></video><span class="playi">▶</span></div><div class="cell"><video controls playsinline preload="metadata" poster="art_hdt.jpg"><source src="rv_09.mp4" type="video/mp4"></video><span class="playi">▶</span></div><div class="cell"><img src="art_agz.jpg"></div></div>
   </div>
   <div class="pnum l">Creative Portfolio</div><div class="pnum r">04</div>
 </section><section class="page divider">
   <div class="pad" style="display:flex;flex-direction:column;justify-content:center">
     <div class="ghost">02</div>
     <div class="eyebrow"><span class="tick" style="background:#fff"></span><span class="t" style="color:#fff">Part Two — Marketing</span></div>
-    <div class="big" style="margin-top:14px">Let’s talk<br><span class="it">numbers.</span></div>
-    <div class="lede">Three selected case studies — turning campaigns and performance data into clear results and growth.</div>
+    <div class="big" style="margin-top:14px">Results that<br><span class="it">speak.</span></div>
+    <div class="lede">Three selected case studies — turning campaigns and performance into clear results and growth.</div>
     <div class="list"><span class="it2">Performance</span><span class="it2">Audience</span><span class="it2">Reporting</span></div>
   </div>
   <div class="pnum l" style="color:#6f6f78">Creative Portfolio</div><div class="pnum r" style="color:#6f6f78">05</div>
