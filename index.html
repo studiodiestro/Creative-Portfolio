@@ -125,8 +125,17 @@ body{padding:26px 0 60px;}
 .statement .big{font-weight:800;font-size:66px;line-height:1.02;letter-spacing:-.03em;max-width:230mm;}
 .statement .big .it{font-weight:500;font-style:italic;}
 .statement .big .bl{color:var(--blue);}
-.reelpage{padding:0;overflow:hidden;background:#000;}
-.reelpage video{width:100%;height:100%;object-fit:cover;display:block;}
+.reelpage{padding:0;overflow:hidden;background:#0b0b0f;display:flex;align-items:center;justify-content:center;}
+.reelpage video{height:100%;width:auto;max-width:100%;object-fit:contain;display:block;background:#0b0b0f;}
+.campgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:6mm;height:calc(100% - 42mm);align-content:center;}
+.campgrid .cell{overflow:hidden;border-radius:3px;background:#000;position:relative;aspect-ratio:4/5;align-self:center;}
+.campgrid .cell img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;}
+.campgrid .carousel img{opacity:0;transition:opacity .7s ease;}
+.campgrid .carousel img.on{opacity:1;}
+.campgrid .lab{position:absolute;left:0;right:0;bottom:0;padding:16px 12px 10px;background:linear-gradient(transparent,rgba(0,0,0,.6));color:#fff;font-family:Poppins;font-weight:600;font-size:12px;letter-spacing:.02em;z-index:2;}
+.campgrid .dots{position:absolute;top:10px;right:10px;display:flex;gap:4px;z-index:2;}
+.campgrid .dots i{width:6px;height:6px;border-radius:999px;background:rgba(255,255,255,.5);}
+.campgrid .dots i.on{background:#fff;}
 .artgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:6mm;height:calc(100% - 42mm);align-content:center;}
 .artgrid .cell{overflow:hidden;border-radius:3px;background:#000;position:relative;aspect-ratio:9/16;align-self:center;}
 .artgrid .cell img{width:100%;height:100%;object-fit:cover;display:block;}
@@ -200,7 +209,7 @@ body{padding:26px 0 60px;}
   </div>
   <div class="pnum l" style="color:#6f6f78">Creative Portfolio</div><div class="pnum r" style="color:#6f6f78">02</div>
 </section><section class="page reelpage">
-  <video controls autoplay muted loop playsinline poster="showreel_poster.jpg"><source src="showreel_web.mp4" type="video/mp4"></video>
+  <video controls autoplay muted loop playsinline poster="teaser_poster.jpg"><source src="teaser_web.mp4" type="video/mp4"></video>
 </section><section class="page">
   <div class="pad">
     <div style="display:flex;justify-content:space-between;align-items:flex-end;margin-bottom:8mm">
@@ -211,6 +220,16 @@ body{padding:26px 0 60px;}
     <div class="artgrid"><div class="cell"><video controls playsinline preload="metadata" poster="art_pedigree.jpg"><source src="pedigree.mp4" type="video/mp4"></video><span class="playi">▶</span></div><div class="cell"><video controls playsinline preload="metadata" poster="art_mqp.jpg"><source src="repagro.mp4" type="video/mp4"></video><span class="playi">▶</span></div><div class="cell"><video controls playsinline preload="metadata" poster="art_mangroove.jpg"><source src="rv_01.mp4" type="video/mp4"></video><span class="playi">▶</span></div><div class="cell"><video controls playsinline preload="metadata" poster="art_ginger.jpg"><source src="rv_02.mp4" type="video/mp4"></video><span class="playi">▶</span></div></div>
   </div>
   <div class="pnum l">Creative Portfolio</div><div class="pnum r">04</div>
+</section><section class="page">
+  <div class="pad">
+    <div style="display:flex;justify-content:space-between;align-items:flex-end;margin-bottom:8mm">
+      <div><div class="eyebrow"><span class="tick"></span><span class="t">Visual — Design &amp; Campaigns</span></div>
+      <h1 class="disp" style="font-size:34px;margin-top:8px">Graphic &amp; campaign design</h1></div>
+      <div class="badge" style="margin:0">MasQpets · QPets · Bahía Papagayo</div>
+    </div>
+    <div class="campgrid"><div class="cell"><img src="st_canasta.jpg" class="on"><div class="lab">MasQpets — Canasta</div></div><div class="cell"><img src="st_arena.jpg" class="on"><div class="lab">QPets — Cat Litter</div></div><div class="cell carousel" data-n="5"><img src="sereno_1.jpg" class="on"><img src="sereno_2.jpg"><img src="sereno_3.jpg"><img src="sereno_4.jpg"><img src="sereno_5.jpg"><div class="dots"><i class="on"></i><i></i><i></i><i></i><i></i></div><div class="lab">Sereno Villas ▸</div></div><div class="cell carousel" data-n="4"><img src="habitat_1.jpg" class="on"><img src="habitat_2.jpg"><img src="habitat_3.jpg"><img src="habitat_4.jpg"><div class="dots"><i class="on"></i><i></i><i></i><i></i></div><div class="lab">Día del Hábitat ▸</div></div></div>
+  </div>
+  <div class="pnum l">Creative Portfolio</div><div class="pnum r">05</div>
 </section><section class="page divider">
   <div class="pad" style="display:flex;flex-direction:column;justify-content:center">
     <div class="ghost">02</div>
@@ -219,7 +238,7 @@ body{padding:26px 0 60px;}
     <div class="lede">Three selected case studies — turning campaigns and performance into clear results and growth.</div>
     <div class="list"><span class="it2">Performance</span><span class="it2">Audience</span><span class="it2">Reporting</span></div>
   </div>
-  <div class="pnum l" style="color:#6f6f78">Creative Portfolio</div><div class="pnum r" style="color:#6f6f78">05</div>
+  <div class="pnum l" style="color:#6f6f78">Creative Portfolio</div><div class="pnum r" style="color:#6f6f78">06</div>
 </section><section class="page">
   <div class="pad case">
     <div class="top">
@@ -244,7 +263,7 @@ body{padding:26px 0 60px;}
       <div class="viz">[ Chart / dashboard visual — to be added ]</div>
     </div>
   </div>
-  <div class="pnum l">Creative Portfolio</div><div class="pnum r">06</div>
+  <div class="pnum l">Creative Portfolio</div><div class="pnum r">07</div>
 </section><section class="page">
   <div class="pad case">
     <div class="top">
@@ -269,7 +288,7 @@ body{padding:26px 0 60px;}
       <div class="viz">[ Chart / dashboard visual — to be added ]</div>
     </div>
   </div>
-  <div class="pnum l">Creative Portfolio</div><div class="pnum r">07</div>
+  <div class="pnum l">Creative Portfolio</div><div class="pnum r">08</div>
 </section><section class="page">
   <div class="pad case">
     <div class="top">
@@ -294,5 +313,17 @@ body{padding:26px 0 60px;}
       <div class="viz">[ Chart / dashboard visual — to be added ]</div>
     </div>
   </div>
-  <div class="pnum l">Creative Portfolio</div><div class="pnum r">08</div>
-</section><section class="page contact"><div class="pad" style="display:flex;flex-direction:column;"><div class="eyebrow"><span class="tick"></span><span class="t" style="color:#cfcfd6">Let’s work together</span></div><h2 style="margin-top:16px;">Your next brand or feed,<br>done <span class="it">right.</span></h2><div style="margin-top:auto;display:flex;justify-content:flex-end;align-items:flex-end;"><div class="it" style="font-size:18px;color:#cfc9ba;text-align:right">Content Creation,<br>Branding &amp; Data</div></div></div><div class="pnum l" style="color:#6f6f78">Creative Portfolio</div><div class="pnum r" style="color:#6f6f78">09</div></section></body></html>
+  <div class="pnum l">Creative Portfolio</div><div class="pnum r">09</div>
+</section><section class="page contact"><div class="pad" style="display:flex;flex-direction:column;"><div class="eyebrow"><span class="tick"></span><span class="t" style="color:#cfcfd6">Let’s work together</span></div><h2 style="margin-top:16px;">Your next brand or feed,<br>done <span class="it">right.</span></h2><div style="margin-top:auto;display:flex;justify-content:flex-end;align-items:flex-end;"><div class="it" style="font-size:18px;color:#cfc9ba;text-align:right">Content Creation,<br>Branding &amp; Data</div></div></div><div class="pnum l" style="color:#6f6f78">Creative Portfolio</div><div class="pnum r" style="color:#6f6f78">10</div></section><script>
+(function(){
+  document.querySelectorAll('.carousel').forEach(function(c){
+    var imgs=c.querySelectorAll('img'), dots=c.querySelectorAll('.dots i'), i=0;
+    if(imgs.length<2) return;
+    setInterval(function(){
+      imgs[i].classList.remove('on'); if(dots[i])dots[i].classList.remove('on');
+      i=(i+1)%imgs.length;
+      imgs[i].classList.add('on'); if(dots[i])dots[i].classList.add('on');
+    }, 2600);
+  });
+})();
+</script></body></html>
